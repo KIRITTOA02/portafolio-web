@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joaquín Ortiz Arias — Desarrollador Backend / Full Stack</title>
+<meta name="description" content="Portafolio de Joaquín Ortiz Arias, desarrollador Backend/Full Stack especializado en Node.js, Express y MySQL. Disponible para proyectos freelance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="nav__brand">JO<span>.</span></a>
+    <nav class="nav__links">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto" class="nav__cta">Contactar</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section id="top" class="hero">
+    <div class="container hero__inner">
+      <p class="hero__eyebrow">Disponible para proyectos freelance</p>
+      <h1>Construyo sistemas web que ordenan el negocio de mis clientes.</h1>
+      <p class="hero__lead">Soy Joaquín Ortiz Arias, desarrollador Backend / Full Stack especializado en Node.js, Express y MySQL. Digitalizo procesos que hoy se manejan en Excel o papel: inventarios, control de clientes, citas, ventas.</p>
+      <div class="hero__actions">
+        <a href="#proyectos" class="btn btn--primary">Ver mi trabajo</a>
+        <a href="#contacto" class="btn btn--ghost">Hablemos de tu proyecto</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="section">
+    <div class="container">
+      <span class="section__tag">Sobre mí</span>
+      <h2>Ingeniero en Sistemas Computacionales, con experiencia real de negocio</h2>
+      <p class="section__lead">
+        Egresé de Ingeniería en Sistemas Computacionales del Instituto Tecnológico Superior de Zongolica.
+        Durante mis residencias profesionales en Automotriz R&amp;R (agencia Volkswagen Orizaba) di soporte técnico de TI,
+        y en paralelo desarrollé como proyecto de titulación un sistema administrativo web completo, hoy usado como
+        referencia de lo que puedo construir para tu negocio.
+      </p>
+      <p class="section__lead">
+        Me especializo en construir sistemas simples de usar, con backend robusto y buenas prácticas —
+        pensados para que tú, el dueño del negocio, dejes de perseguir información en Excel o en papel.
+      </p>
+    </div>
+  </section>
+
+  <section id="proyectos" class="section section--alt">
+    <div class="container">
+      <span class="section__tag">Proyecto destacado</span>
+      <h2>Sistema Administrativo Web — Gestión Volkswagen</h2>
+      <div class="project-card">
+        <div class="carousel" id="projectCarousel">
+          <div class="carousel__track">
+            <figure class="carousel__slide">
+              <img src="assets/auth.png" alt="Pantalla de inicio de sesión del sistema, con autenticación por correo y contraseña" loading="lazy">
+              <figcaption>Inicio de sesión con autenticación</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+              <img src="assets/home.png" alt="Pantalla principal del sistema tras iniciar sesión" loading="lazy">
+              <figcaption>Panel principal del sistema</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+              <img src="assets/panel-de-control.png" alt="Panel de control con filtros de búsqueda por tabla, concesionaria, puesto y servidor" loading="lazy">
+              <figcaption>Panel de control con filtros de búsqueda avanzada</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+              <img src="assets/tablas.png" alt="Vista de gestión de una tabla dinámica con sus registros" loading="lazy">
+              <figcaption>Gestión dinámica de tablas y registros</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+              <img src="assets/crud.png" alt="Formulario para crear una nueva tabla dinámica con columnas y llaves foráneas" loading="lazy">
+              <figcaption>Creación de tablas dinámicas con columnas y llaves foráneas</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+              <img src="assets/importar-excel.png" alt="Modal para importar un archivo Excel al sistema" loading="lazy">
+              <figcaption>Importación masiva de datos desde Excel</figcaption>
+            </figure>
+          </div>
+          <button type="button" class="carousel__btn carousel__btn--prev" aria-label="Captura anterior">‹</button>
+          <button type="button" class="carousel__btn carousel__btn--next" aria-label="Siguiente captura">›</button>
+          <div class="carousel__dots" role="tablist" aria-label="Seleccionar captura"></div>
+        </div>
+        <div class="project-card__body">
+          <p>
+            Sistema administrativo web full stack desarrollado como proyecto de titulación e implementado en un
+            entorno real de negocio (agencia automotriz). Digitaliza el control de inventario, registros y consultas,
+            con funcionalidades CRUD dinámicas.
+          </p>
+          <ul class="project-card__list">
+            <li>Backend con Node.js y Express; base de datos relacional en MySQL</li>
+            <li>Arquitectura separada frontend / backend siguiendo buenas prácticas</li>
+            <li>Refactorizado para portabilidad: configuración por variables de entorno, desplegable en cualquier entorno</li>
+          </ul>
+          <div class="project-card__tags">
+            <span>Node.js</span><span>Express</span><span>MySQL</span><span>APIs REST</span>
+          </div>
+          <a href="https://github.com/KIRITTOA02/gestion-volkswagen" target="_blank" rel="noopener" class="btn btn--primary">Ver repositorio en GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="section">
+    <div class="container">
+      <span class="section__tag">Servicios</span>
+      <h2>En qué puedo ayudarte</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Sistemas administrativos a medida</h3>
+          <p>Control de inventario, clientes, ventas o citas — reemplaza el Excel por un sistema hecho para tu negocio.</p>
+        </div>
+        <div class="card">
+          <h3>APIs REST y backend</h3>
+          <p>Backend robusto con Node.js y Express para conectar tu sistema con otras herramientas o apps.</p>
+        </div>
+        <div class="card">
+          <h3>Bases de datos</h3>
+          <p>Diseño y administración de bases de datos relacionales en MySQL, pensadas para crecer con tu negocio.</p>
+        </div>
+        <div class="card">
+          <h3>Mantenimiento y soporte</h3>
+          <p>Corrección de errores, mejoras y soporte técnico posterior a la entrega de tu sistema.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="section section--alt">
+    <div class="container">
+      <span class="section__tag">Habilidades técnicas</span>
+      <h2>Stack con el que trabajo</h2>
+      <div class="skills">
+        <span>JavaScript (ES6+)</span>
+        <span>Node.js</span>
+        <span>Express.js</span>
+        <span>MySQL</span>
+        <span>APIs REST</span>
+        <span>HTML5 / CSS3</span>
+        <span>Git / GitHub</span>
+        <span>Programación Orientada a Objetos</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section contact">
+    <div class="container">
+      <span class="section__tag">Contacto</span>
+      <h2>¿Tienes un proceso que hoy se maneja en Excel o papel?</h2>
+      <p class="section__lead">Cuéntame de tu negocio y te propongo cómo digitalizarlo. Respuesta rápida garantizada.</p>
+      <div class="contact__links">
+        <a href="mailto:joachoverde02@gmail.com" class="btn btn--primary">joachoverde02@gmail.com</a>
+        <a href="https://github.com/KIRITTOA02" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+        <a href="https://www.linkedin.com/in/KIRITTOA02-b32837209" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>© <span id="year"></span> Joaquín Ortiz Arias — Ixtaczoquitlán, Veracruz, México</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
